@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'NOVA_TV_Launcher_Android_Project.zip'
+      - 'NOVA_TV_Launcher_Android_Project_Updated.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -17,7 +17,7 @@ jobs:
       - name: Extract Android project archive
         run: |
           mkdir source
-          unzip NOVA_TV_Launcher_Android_Project.zip -d source
+          unzip NOVA_TV_Launcher_Android_Project_Updated.zip -d source
           test -f source/NovaTVLauncher/settings.gradle
 
       - name: Set up Java
